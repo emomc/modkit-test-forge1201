@@ -1,0 +1,12 @@
+build/
+.gradle/
+run/
+run-data/
+logs/
+.idea/
+*.iml
+.vscode/
+*.hprof
+out/
+bin/
+.emcmodkit/

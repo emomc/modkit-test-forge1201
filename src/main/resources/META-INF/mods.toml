@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "emcforge"
+version = "1.0.0"
+displayName = "EMC Test Forge"
+authors = "EMC Team"
+description = '''Forge 1.20.1 acceptance test'''
+logoFile = "assets/emcforge/icon.png"
+
+[[dependencies.emcforge]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.emcforge]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"

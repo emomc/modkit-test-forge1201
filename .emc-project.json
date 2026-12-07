@@ -1,0 +1,17 @@
+{
+  "generator": "EMC ModKit",
+  "generator_version": "1.0.0",
+  "created_at": "2026-11-23 01:15:51",
+  "minecraft": "1.20.1",
+  "loaders": [
+    "forge"
+  ],
+  "java": 17,
+  "gradle": "8.8",
+  "fabric": null,
+  "forge": "47.4.29",
+  "neoforge": null,
+  "mod_id": "emcforge",
+  "mod_name": "EMC Test Forge",
+  "package": "com.emc.emcforge"
+}
